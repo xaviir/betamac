@@ -1,0 +1,92 @@
+
+body {
+
+  background-color: gray;
+  display: grid;
+  place-items: center;
+
+}
+
+h1 {
+  font-family: "FreeSerif", serif; 
+  font-size: 100px;
+  padding: 25px;
+}
+
+p {
+  font-family: "FreeSans", sans-serif; 
+  padding: 15px;
+  font-size: 50px;
+  font-weight: bold;
+
+}
+
+#box {
+
+  display: none;
+  width: 800px;
+  height: 500px;
+  background-color: #D3D3D3;
+
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+
+}
+
+
+#start {
+
+  width: 200px;
+  height: 100px;
+  font-size: 75px;
+  font-family: "Adwaita Sans", sans-serif;
+  font-weight: bold;
+
+  display: block;
+  align-items: center;
+  justify-content: center;
+
+}
+
+#txt {
+  
+  width: 500px;
+  font-family: "FreeSans", sans-serif;
+  font-size: 50px;
+  font-weight: bold;
+
+  padding: 10px;
+  background-color: #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
+  border-radius: 6px;
+  box-sizing: border-box;
+  text-align: center;
+
+}
+
+#score {
+
+  font-family: "FreeSans", sans-serif;
+  font-size: 20px;
+
+  position: absolute;
+  padding: 15px;
+  top: 0;
+  right: 0;
+
+}
+
+#time {
+
+  font-family: "FreeSans", sans-serif;
+  font-size: 20px;
+
+  position: absolute;
+  padding: 15px;
+  top: 0;
+  left: 0;
+
+}
